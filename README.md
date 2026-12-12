@@ -4,25 +4,25 @@
   =============================================================================
   How to use:
   1. Create a repository named `spidyraj` on GitHub (github.com/spidyraj/spidyraj)
-  2. Copy this entire file into `README.md` of that repository.
-  3. (Optional) Add the Platane/snk GitHub Action to generate the animated
-     contribution snake at `output/github-contribution-grid-snake-dark.svg`.
+  2. Copy this `README.md` and `assets/ai-pipeline.svg` into that repository.
+  3. (Optional) Add the snake workflow below to `.github/workflows/snake.yml`
+     in `spidyraj/spidyraj` to enable the animated contribution snake.
   =============================================================================
 -->
 
 <div align="center">
 
-<!-- Animated Cyber-Dark Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0b1120,100:00e5ff&height=210&section=header&text=DIVYANSHU%20RAJ&fontSize=56&fontColor=f0f6fc&fontAlignY=38&desc=AI%20%26%20Backend%20Systems%20Engineer%20%E2%80%A2%20Fractal%20Analytics&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Divyanshu Raj Banner" />
+<!-- Animated Cyber-Dark Header Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0b1120,100:00e5ff&height=215&section=header&text=DIVYANSHU%20RAJ&fontSize=56&fontColor=f0f6fc&fontAlignY=38&desc=AI%20%26%20Backend%20Systems%20Engineer&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Divyanshu Raj Banner" />
 
-<!-- Animated Typing Subtitles -->
+<!-- Animated Multi-Line Typing Terminal -->
 <a href="https://portfoliodivyanshu.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&multiline=false&width=720&height=42&lines=AI+Engineer+Intern+%40+Fractal+Analytics+(Bengaluru);Building+Tool-Using+Agents+%E2%80%A2+LangGraph+%26+MCP;Custom+Eval+Pipelines+%E2%80%A2+DeepEval+%26+Inspect+AI;FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Guardrailed+Dual-RAG" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=2600&pause=850&color=00E5FF&center=true&vCenter=true&multiline=false&width=760&height=44&lines=AI+Engineer+%E2%80%A2+Tool-Using+Agents+%26+LangGraph;Reusable+MCP+Servers+%E2%80%A2+Guardrailed+Dual-RAG;Custom+Eval+Pipelines+%E2%80%A2+DeepEval+%26+Inspect+AI;FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Production+Microservices" alt="Typing Animation" />
 </a>
 
 <br />
 
-<!-- Navigation & Social Badges -->
+<!-- Quick Action & Live Telemetry Badges -->
 <p>
   <a href="https://portfoliodivyanshu.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Live_Site-00e5ff?style=for-the-badge&logo=vercel&logoColor=060913" alt="Portfolio" />
@@ -40,29 +40,27 @@
 
 ---
 
+### `⚡ Animated System Architecture`
+
+<div align="center">
+  <img src="./assets/ai-pipeline.svg" width="100%" alt="Animated Agentic AI & Eval Pipeline" />
+</div>
+
+---
+
 ### `>_ system.profile`
 
 ```yaml
 engineer:
   name: "Divyanshu Raj"
-  role: "Project Intern — AI Engineer @ Fractal Analytics (Jun 2026 – Present)"
+  role: "AI Engineer & Backend Systems Developer"
   location: "Bengaluru, India"
-  education: "B.Tech IT @ KIIT University (2022–2026) · 9.29 CGPA"
   focus:
     - "Tool-Using AI Agents (SQL Query Agents, LangGraph StateGraphs, Reusable MCP Servers)"
-    - "AI Evaluation & Regression Benchmarking (DeepEval, Inspect AI, DocBench, SpreadBench)"
+    - "AI Evaluation & Benchmarking (DeepEval, Inspect AI, DocBench, SpreadBench)"
     - "Production Backends (FastAPI, SQLAlchemy 2.0, PostgreSQL, Redis, Docker)"
   philosophy: "Correctness, observability, and defense-in-depth over feature velocity."
 ```
-
----
-
-### `⚡ Current Focus @ Fractal Analytics`
-
-- 🤖 **Tool-Using AI Agents**: Engineering enterprise SQL Query Agents and custom agent toolchains.
-- 🧪 **AI Evaluation Platform**: Built internal benchmarking pipelines using **Inspect AI**, **DocBench**, and **SpreadBench** to measure reliability and quality.
-- 📊 **Custom DeepEval Metrics**: Authored domain metrics for SQL generation accuracy, query execution correctness, RAG retrieval quality, and answer faithfulness.
-- 🔁 **Regression-Driven Reliability**: Running automated benchmark suites to surface model/agent failure patterns and harden production systems.
 
 ---
 
@@ -110,9 +108,13 @@ engineer:
 
 ---
 
-### `📊 Live GitHub Telemetry`
+### `📊 Live GitHub Telemetry & Trophies`
 
 <div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=spidyraj&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="95%" alt="GitHub Trophies" />
+
+<br /><br />
 
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=spidyraj&show_icons=true&bg_color=060913&title_color=00e5ff&icon_color=00ff88&text_color=f0f6fc&hide_border=true&rank_icon=github" alt="GitHub Stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=spidyraj&layout=compact&bg_color=060913&title_color=00e5ff&text_color=f0f6fc&hide_border=true" alt="Top Languages" />
@@ -127,12 +129,47 @@ engineer:
 
 </div>
 
-<!-- Optional Animated Contribution Snake (uncomment after adding Platane/snk GitHub Action to spidyraj/spidyraj) -->
-<!--
+---
+
+### `🐍 Animated Contribution Snake`
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/spidyraj/spidyraj/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/spidyraj/spidyraj/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </div>
--->
+
+<details>
+<summary>⚙️ Click to view <code>.github/workflows/snake.yml</code> (paste into <code>spidyraj/spidyraj</code> to animate the snake)</summary>
+
+```yaml
+name: Generate Contribution Snake
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: spidyraj
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+</details>
 
 ---
 
@@ -140,12 +177,11 @@ engineer:
 
 - 🥇 **IBM RAG and Agentic AI Professional Certificate** — *IBM (Sep 2025)*
 - 🥈 **Runner-up, Lumen Hackathon** — *Built an ML-driven telecom plan recommendation engine based on user behavior (Nov 2025)*
-- 🎓 **9.29 / 10 CGPA** — *B.Tech in Information Technology, KIIT University (2022–2026)*
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0b1120,100:060913&height=110&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0b1120,100:060913&height=115&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
 
 </div>
